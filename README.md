@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that wraps the Doppler CLI for seamless secrets management integration with Claude and other MCP clients.
 
+<a href="https://glama.ai/mcp/servers/@aledlie/doppler-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@aledlie/doppler-mcp/badge" alt="Doppler Server MCP server" />
+</a>
+
 ## Overview
 
 This MCP server provides a bridge between MCP-compatible applications (like Claude Desktop) and the Doppler CLI, allowing you to manage secrets, projects, configs, and environments through natural language interactions.
